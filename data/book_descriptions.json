@@ -1,0 +1,26 @@
+{
+    "by_id": {},
+    "by_slug": {
+        "python-crash-course-2nd-edition": {
+            "deskripsi": "Buku referensi untuk belajar Python secara cepat dengan latihan proyek web, game sederhana, dan otomasi skrip."
+        },
+        "pemrograman-web": {
+            "deskripsi": "Membahas fondasi HTML, CSS, JavaScript, hingga integrasi backend agar pembaca mampu membangun aplikasi web modern."
+        },
+        "database-design": {
+            "deskripsi": "Memandu pembaca merancang struktur basis data yang rapi, aman, dan efisien menggunakan studi kasus nyata."
+        },
+        "matematika-dasar": {
+            "deskripsi": "Rangkuman konsep aritmatika, aljabar, dan geometri dasar lengkap dengan contoh penerapan sehari-hari."
+        },
+        "novel-laskar-pelangi": {
+            "deskripsi": "Menceritakan perjuangan anak-anak Belitung mengejar pendidikan dengan latar budaya lokal yang kuat dan inspiratif."
+        },
+        "clean-code": {
+            "deskripsi": "Menjelaskan prinsip penyusunan kode yang bersih, mudah diuji, dan mudah dirawat dalam proyek perangkat lunak besar."
+        },
+        "struktur-data-dan-algoritma": {
+            "deskripsi": "Mengulas struktur data populer beserta algoritma penting yang sering dipakai dalam pemrograman kompetitif dan industri."
+        }
+    }
+}
