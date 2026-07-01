@@ -26,7 +26,7 @@ function is_anggota() {
 }
 
 // Base URL
-define('BASE_URL', 'http://localhost/PraktikumPemrogramanWeb/PerpustakaanUAS/');
+define('BASE_URL', 'http://localhost/Project-PerpustakaanNusantaraLiterasi/');
 define('BOOK_DESC_FILE', __DIR__ . '/data/book_descriptions.json');
 
 // Helper functions
@@ -128,9 +128,9 @@ function get_avatar_url($photo = null, $name = 'User')
         }
     }
     $initial = htmlspecialchars($initial, ENT_QUOTES, 'UTF-8');
-    $svg = '<?xml version="1.0" encoding="UTF-8"?>'
-         . '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">'
-         . '<rect width="128" height="128" rx="64" fill="#2563eb"/>'
+        $svg = '<?xml version="1.0" encoding="UTF-8"?>'
+            . '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">'
+             . '<rect width="128" height="128" rx="64" fill="#2563eb"/>'
          . '<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"'
          . ' font-family="Poppins, Arial, sans-serif" font-size="64" fill="#ffffff">'
          . $initial

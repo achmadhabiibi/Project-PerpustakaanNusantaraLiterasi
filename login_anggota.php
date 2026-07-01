@@ -130,7 +130,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                         <input type="checkbox" name="remember" class="mr-2">
                         <span class="text-sm text-gray-600">Ingat saya</span>
                     </label>
-                    <a href="#" class="text-sm text-blue-600 hover:text-blue-800">
+                    <a href="forgot_password.php" class="text-sm text-blue-600 hover:text-blue-800">
                         Lupa password?
                     </a>
                 </div>
@@ -143,7 +143,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             <div class="mt-6 text-center">
                 <p class="text-gray-600 text-sm">
                     Belum punya akun? 
-                    <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">
+                    <a href="daftar.php" class="text-blue-600 hover:text-blue-800 font-medium">
                         Daftar sekarang
                     </a>
                 </p>

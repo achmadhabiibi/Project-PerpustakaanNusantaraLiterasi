@@ -19,13 +19,13 @@ document.addEventListener('DOMContentLoaded', function() {
                 toast: true
             });
         },
-
+                        confirmButtonColor: '#2563eb'
         error: function(title, message = '') {
             Swal.fire({
                 icon: 'error',
                 title: title,
                 text: message,
-                confirmButtonColor: '#2563eb'
+                confirmButtonColor: '#16a34a'
             });
         },
 
@@ -37,23 +37,23 @@ document.addEventListener('DOMContentLoaded', function() {
                 confirmButtonColor: '#f59e0b'
             });
         },
-
+                        confirmButtonColor: '#2563eb'
         info: function(title, message = '') {
             Swal.fire({
                 icon: 'info',
                 title: title,
                 text: message,
-                confirmButtonColor: '#2563eb'
+                confirmButtonColor: '#16a34a'
             });
         },
 
-        confirm: function(title, message, callback, confirmText = 'Ya', cancelText = 'Batal') {
+                        confirmButtonColor: '#2563eb',
             Swal.fire({
                 title: title,
                 text: message,
                 icon: 'question',
                 showCancelButton: true,
-                confirmButtonColor: '#2563eb',
+                confirmButtonColor: '#16a34a',
                 cancelButtonColor: '#64748b',
                 confirmButtonText: confirmText,
                 cancelButtonText: cancelText
@@ -69,14 +69,14 @@ document.addEventListener('DOMContentLoaded', function() {
             let errorMessage = '<ul style="text-align: left;">';
             errors.forEach(error => {
                 errorMessage += `<li>${error}</li>`;
-            });
+                        confirmButtonColor: '#2563eb'
             errorMessage += '</ul>';
 
             Swal.fire({
                 icon: 'error',
                 title: 'Validation Error',
                 html: errorMessage,
-                confirmButtonColor: '#2563eb'
+                confirmButtonColor: '#16a34a'
             });
         },
 
